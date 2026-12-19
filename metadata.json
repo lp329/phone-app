@@ -1,0 +1,6 @@
+{
+  "name": "木製ラビリンス — 玉転がし迷路",
+  "description": "スマホを傾けて金属のボールをゴールへ導く、温かみのある木製ボード風の玉転がし迷路ゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
